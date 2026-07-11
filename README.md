@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:0a0a0a,80:111111,100:1a1a1a&height=220&section=header&text=Rafael%20Lopes%20de%20Souza&fontSize=38&fontColor=C9A84C&fontAlignY=40&desc=Backend%20Engineer%20%E2%80%94%20Node.js%20%C2%B7%20TypeScript%20%C2%B7%20PostgreSQL&descAlignY=62&descSize=15&descColor=6b6b6b" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:0a0a0a,70:111111,100:C9A84C&height=230&section=header&text=Rafael%20Lopes%20de%20Souza&fontSize=40&fontColor=C9A84C&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%94%20Node.js%20%C2%B7%20TypeScript%20%C2%B7%20Next.js%20%C2%B7%20PostgreSQL&descAlignY=60&descSize=15&descColor=8a8a8a" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=C9A84C&center=true&vCenter=true&multiline=false&repeat=true&width=640&lines=Arquitetando+APIs+que+escalam.;Node.js+%7C+TypeScript+%7C+PostgreSQL+%7C+Prisma;Clean+Architecture+%7C+SOLID+%7C+DDD;Back-end+%C3%A9+onde+a+l%C3%B3gica+vive.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=C9A84C&center=true&vCenter=true&multiline=false&repeat=true&width=680&lines=Arquitetando+APIs+que+escalam.;Node.js+%7C+TypeScript+%7C+Next.js+%7C+PostgreSQL+%7C+Prisma;Clean+Architecture+%7C+SOLID+%7C+Domain-Driven+Design;C%C3%B3digo+limpo+n%C3%A3o+%C3%A9+op%C3%A7%C3%A3o+%E2%80%94+%C3%A9+profissionalismo.)](https://git.io/typing-svg)
 
 </div>
 
@@ -24,6 +24,10 @@
   <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C"/>
 </a>
 &nbsp;
+<a href="https://devrafaelprogrammer-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-0a0a0a?style=flat-square&logo=vercel&logoColor=C9A84C"/>
+</a>
+&nbsp;
 <img src="https://komarev.com/ghpvc/?username=DevRafaelprogrammer&label=profile+views&color=C9A84C&style=flat-square"/>
 
 </div>
@@ -37,13 +41,15 @@ const engineer = {
   education: "Tecnólogo Back-End · UNICID (2025–2027)",
   stack: {
     languages:  ["TypeScript", "JavaScript", "Python", "Java", "SQL"],
-    runtime:    ["Node.js", "Express", "NestJS"],
+    backend:    ["Node.js", "Express", "NestJS"],
+    frontend:   ["Next.js", "React"],
     databases:  ["PostgreSQL", "MongoDB", "Redis", "MySQL"],
     orm:        ["Prisma", "TypeORM"],
     auth:       ["JWT RS256", "OAuth2", "bcrypt", "RBAC"],
-    infra:      ["Supabase", "Docker", "Git", "Linux"],
+    infra:      ["Vercel", "Supabase", "Docker", "Git", "Linux"],
     cloud:      ["AWS (EC2, RDS, S3)"],
   },
+  architecture: ["Clean Architecture", "SOLID", "Domain-Driven Design"],
   principle: () => "Código limpo não é opção — é profissionalismo.",
 } as const;
 ```
@@ -62,12 +68,20 @@ const engineer = {
 ![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=3776AB)
 ![Java](https://img.shields.io/badge/Java-0a0a0a?style=flat-square&logo=openjdk&logoColor=ED8B00)
 
-**Frameworks & APIs**
+**Back-end & APIs**
 
 ![Express](https://img.shields.io/badge/Express-0a0a0a?style=flat-square&logo=express&logoColor=ffffff)
 ![NestJS](https://img.shields.io/badge/NestJS-0a0a0a?style=flat-square&logo=nestjs&logoColor=E0234E)
 ![REST](https://img.shields.io/badge/REST_API-0a0a0a?style=flat-square&logo=fastapi&logoColor=009688)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0a0a0a?style=flat-square&logo=springboot&logoColor=6DB33F)
+![Zod](https://img.shields.io/badge/Zod-0a0a0a?style=flat-square&logo=zod&logoColor=3E67B1)
+
+**Front-end**
+
+![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=nextdotjs&logoColor=ffffff)
+![React](https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-0a0a0a?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0a0a0a?style=flat-square&logo=css3&logoColor=1572B6)
 
 **Banco de Dados & ORM**
 
@@ -80,6 +94,7 @@ const engineer = {
 **Infraestrutura & Ferramentas**
 
 ![Docker](https://img.shields.io/badge/Docker-0a0a0a?style=flat-square&logo=docker&logoColor=2496ED)
+![Vercel](https://img.shields.io/badge/Vercel-0a0a0a?style=flat-square&logo=vercel&logoColor=ffffff)
 ![Supabase](https://img.shields.io/badge/Supabase-0a0a0a?style=flat-square&logo=supabase&logoColor=3ECF8E)
 ![AWS](https://img.shields.io/badge/AWS-0a0a0a?style=flat-square&logo=amazonaws&logoColor=FF9900)
 ![Git](https://img.shields.io/badge/Git-0a0a0a?style=flat-square&logo=git&logoColor=F05032)
@@ -103,15 +118,29 @@ API REST construída com Node.js + TypeScript + Express + Prisma ORM + PostgreSQ
 
 `Node.js` `TypeScript` `Prisma` `PostgreSQL` `Redis` `JWT RS256`
 
+<a href="https://github.com/DevRafaelprogrammer/NewCorporation">
+  <img src="https://img.shields.io/badge/C%C3%B3digo-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C"/>
+</a>
+<a href="https://newcorporation.netlify.app/">
+  <img src="https://img.shields.io/badge/Ver_no_ar-0a0a0a?style=flat-square&logo=netlify&logoColor=C9A84C"/>
+</a>
+
 </td>
 <td width="50%" valign="top">
 
-### BepeAI
-**Automação jurídica com IA**
+### ConvertX
+**Conversor de moedas em tempo real**
 
-Plataforma de geração automática de documentos jurídicos brasileiros. Pipeline RAG com integração LLM, endpoints de automação e processamento de linguagem natural aplicado ao direito.
+Conversor com cerca de trinta moedas e cotações oficiais do Banco Central Europeu, indicadores de variação diária frente ao dólar e atualização contínua ao longo do dia útil. Interface premium construída sem frameworks — HTML, CSS e JavaScript vanilla — com deploy na Vercel.
 
-`Node.js` `TypeScript` `LLM APIs` `RAG` `NestJS` `PostgreSQL`
+`JavaScript` `HTML5` `CSS3` `API de câmbio` `Vercel`
+
+<a href="https://github.com/DevRafaelprogrammer/convertX">
+  <img src="https://img.shields.io/badge/C%C3%B3digo-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C"/>
+</a>
+<a href="https://convertxcoin.vercel.app/">
+  <img src="https://img.shields.io/badge/Ver_no_ar-0a0a0a?style=flat-square&logo=vercel&logoColor=C9A84C"/>
+</a>
 
 </td>
 </tr>
@@ -119,21 +148,32 @@ Plataforma de geração automática de documentos jurídicos brasileiros. Pipeli
 <td width="50%" valign="top">
 
 ### NextJuris
-**Legal tech — Interface & Branding**
+**Legal tech — geração de relatórios jurídicos**
 
-Plataforma jurídica digital com identidade visual premium. Construção de UI/UX, design system e arquitetura de API para gestão de processos legais.
+Plataforma jurídica digital com identidade visual premium para geração automática de relatórios. UI/UX construída em Next.js + React sobre design system próprio, com arquitetura de API em Node.js para gestão de processos legais.
 
-`TypeScript` `React` `Node.js` `PostgreSQL`
+`Next.js` `React` `TypeScript` `Node.js` `PostgreSQL`
+
+<a href="https://github.com/DevRafaelprogrammer/NextJuris">
+  <img src="https://img.shields.io/badge/C%C3%B3digo-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### Portfolio & Open Source
+### Portfólio & Open Source
 **Código disponível no GitHub**
 
-Repositórios com exemplos de Clean Architecture, autenticação segura, modelagem de banco de dados relacional e experimentos com ferramentas de IA local (Ollama).
+Portfólio pessoal com estética editorial dark publicado na Vercel, além de repositórios com exemplos de Clean Architecture, autenticação segura, modelagem de banco de dados relacional e experimentos com ferramentas de IA local (Ollama).
 
-[![GitHub](https://img.shields.io/badge/Ver_no_GitHub-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C)](https://github.com/DevRafaelprogrammer)
+`TypeScript` `Node.js` `Clean Architecture` `Vercel`
+
+<a href="https://devrafaelprogrammer-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio_no_ar-0a0a0a?style=flat-square&logo=vercel&logoColor=C9A84C"/>
+</a>
+<a href="https://github.com/DevRafaelprogrammer">
+  <img src="https://img.shields.io/badge/Ver_no_GitHub-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C"/>
+</a>
 
 </td>
 </tr>
@@ -145,11 +185,16 @@ Repositórios com exemplos de Clean Architecture, autenticação segura, modelag
 
 ### Desenvolvedor Backend — Projetos Freelance *(2023 — Presente)*
 
-- Desenvolvimento de **APIs RESTful** e sistemas back-end com Node.js, TypeScript e Java, integrando camada de dados e interfaces React em ambiente de produção
+- Desenvolvimento de **APIs RESTful** e sistemas back-end com Node.js, TypeScript e Java, integrando camada de dados e interfaces Next.js/React em ambiente de produção
 - Modelagem de **bancos de dados relacionais** em PostgreSQL — schemas, índices, RLS e políticas de acesso multi-tenant
 - Implementação de **autenticação segura**: JWT RS256, bcrypt, httpOnly cookies, refresh tokens e controle de acesso baseado em roles (RBAC)
-- Integração com serviços de **cloud AWS** (EC2, RDS, S3) com foco em disponibilidade e escalabilidade
+- Integração com serviços de **cloud AWS** (EC2, RDS, S3) e deploys contínuos na **Vercel**, com foco em disponibilidade e escalabilidade
 - Aplicação consistente de **Clean Architecture**, princípios SOLID e Domain-Driven Design nos sistemas entregues
+
+## Formação
+
+- **Tecnólogo em Desenvolvimento Back-End** — UNICID *(2025 — 2027)*
+- Estudo contínuo de arquitetura de software, sistemas distribuídos e segurança de aplicações
 
 ---
 
@@ -169,12 +214,10 @@ Repositórios com exemplos de Clean Architecture, autenticação segura, modelag
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,60:0a0a0a,100:000000&height=100&section=footer" width="100%"/>
-
-*São José dos Campos, SP — Brasil · Disponível para oportunidades*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A84C,30:1a1a1a,70:0a0a0a,100:000000&height=140&section=footer" width="100%"/>
 
 </div>
