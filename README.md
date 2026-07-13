@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:0a0a0a,70:111111,100:C9A84C&height=230&section=header&text=Rafael%20Lopes%20de%20Souza&fontSize=40&fontColor=C9A84C&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%94%20Node.js%20%C2%B7%20TypeScript%20%C2%B7%20Next.js%20%C2%B7%20PostgreSQL&descAlignY=60&descSize=15&descColor=8a8a8a" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:0a0a0a,70:111111,100:C9A84C&height=230&section=header&text=Rafael%20Lopes%20de%20Souza&fontSize=40&fontColor=C9A84C&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%94%20Node.js%20%C2%B7%20TypeScript%20%C2%B7%20Next.js%20%C2%B7%20PostgreSQL&descAlignY=60&descSize=15&descColor=8a8a8a" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=C9A84C&center=true&vCenter=true&multiline=false&repeat=true&width=680&lines=Arquitetando+APIs+que+escalam.;Node.js+%7C+TypeScript+%7C+Next.js+%7C+PostgreSQL+%7C+Prisma;Clean+Architecture+%7C+SOLID+%7C+Domain-Driven+Design;C%C3%B3digo+limpo+n%C3%A3o+%C3%A9+op%C3%A7%C3%A3o+%E2%80%94+%C3%A9+profissionalismo.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=C9A84C&center=true&vCenter=true&multiline=false&repeat=true&width=680&lines=Sistemas+full-stack+que+escalam.;Next.js+%7C+Fastify+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis;Tempo+real+%7C+APIs+versionadas+%7C+Clean+Architecture;C%C3%B3digo+limpo+n%C3%A3o+%C3%A9+op%C3%A7%C3%A3o+%E2%80%94+%C3%A9+profissionalismo.)](https://git.io/typing-svg)
 
 </div>
 
@@ -41,8 +41,8 @@ const engineer = {
   education: "Tecnólogo Back-End · UNICID (2025–2027)",
   stack: {
     languages:  ["TypeScript", "JavaScript", "Python", "Java", "SQL"],
-    backend:    ["Node.js", "Express", "NestJS"],
-    frontend:   ["Next.js", "React"],
+    backend:    ["Node.js", "Fastify", "Express", "NestJS"],
+    frontend:   ["Next.js", "React", "TanStack Query", "Tailwind"],
     databases:  ["PostgreSQL", "MongoDB", "Redis", "MySQL"],
     orm:        ["Prisma", "TypeORM"],
     auth:       ["JWT RS256", "OAuth2", "bcrypt", "RBAC"],
@@ -106,6 +106,54 @@ const engineer = {
 ---
 
 ## Projetos em Destaque
+
+<div align="center">
+
+### ⭐ Casttle &nbsp;·&nbsp; *Plataforma full-stack de cotações de criptomoedas em tempo real*
+
+</div>
+
+Site público de cotações das **100 maiores criptomoedas** — preço, variação 24h, market cap, histórico e sparkline 7d, atualizados a cada minuto. Construído como um **BFF (Backend-for-Frontend) com camada de cache**: o frontend nunca fala direto com a fonte externa, o que protege o *rate limit*, padroniza contratos e mantém a página viva mesmo quando a API upstream falha. É o projeto que reúne, num só monorepo em produção, decisões de engenharia de nível sênior — do domínio isolado ao tempo real na tela.
+
+```mermaid
+flowchart LR
+    B[Browser] -->|SSR / ISR 60s| F[FrontEnd<br/>Next.js 16 + Tailwind]
+    B -->|WebSocket 1s| A
+    F -->|"REST /v1 (JSON)"| A[BackEnd<br/>Fastify 5 + TypeScript]
+    A -->|cache-aside<br/>TTL 60s–5min| C[(Cache<br/>Redis ou Memory)]
+    A -->|timeout 8s + retry<br/>+ stale fallback| G[CoinGecko API]
+    B -.->|preço/variação ao vivo| W[(WebSocket<br/>Binance)]
+```
+
+- **Clean Architecture pragmática por feature** — domínio e casos de uso não conhecem Fastify nem a API externa; dependem apenas das portas `MarketDataPort` e `CachePort`.
+- **API REST `/v1` versionada com OpenAPI/Swagger**, validação de entrada e saída com **Zod** e erros no padrão **RFC 7807** (Problem Details) — *stack trace* nunca vaza em produção.
+- **Cache-aside com _stale-while-revalidate_**: se a fonte cair ou responder 429, serve o último valor conhecido em vez de erro. `MemoryCache` por padrão, **Redis** (Upstash) ao escalar horizontalmente.
+- **Tempo real na tabela** via **WebSocket multiplexado da Binance** (batch visual de 1s, reconciliação seletiva por linha com `React.memo`); rank e market cap seguem o ciclo lento do BFF via **TanStack Query**.
+- **Produção hardening**: `helmet`, CORS restrito por env, rate limit 60 req/min por IP, logs estruturados em JSON (**Pino**), *health/ready checks* e **Docker**.
+
+`Next.js 16` `Fastify 5` `TypeScript` `TanStack Query` `WebSocket` `Redis` `Zod` `Pino` `Docker` `Vercel`
+
+<div align="center">
+
+<a href="https://casttleenterprise.vercel.app">
+  <img src="https://img.shields.io/badge/Ver_no_ar-0a0a0a?style=flat-square&logo=vercel&logoColor=C9A84C"/>
+</a>
+&nbsp;
+<a href="https://casttleenterprise-api.vercel.app/docs">
+  <img src="https://img.shields.io/badge/API_%C2%B7_Swagger-0a0a0a?style=flat-square&logo=swagger&logoColor=C9A84C"/>
+</a>
+&nbsp;
+<a href="https://casttleenterprise.vercel.app/edicao">
+  <img src="https://img.shields.io/badge/Edi%C3%A7%C3%A3o_tick--a--tick-0a0a0a?style=flat-square&logo=readdotcv&logoColor=C9A84C"/>
+</a>
+&nbsp;
+<a href="https://github.com/DevRafaelprogrammer/Casttle">
+  <img src="https://img.shields.io/badge/C%C3%B3digo-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C"/>
+</a>
+
+</div>
+
+<br/>
 
 <table>
 <tr>
