@@ -109,6 +109,50 @@ const engineer = {
 
 <div align="center">
 
+### ⭐ Leypow &nbsp;·&nbsp; *Plataforma full-stack de cotações da bolsa de valores (B3) ao vivo*
+
+</div>
+
+Site público com as **maiores ações da B3 por market cap** — preço, variação do dia, market cap e sparkline 7d — num painel **vivo 24h**: canal rápido de ticks a cada 10s, fita de cotações com câmbio e cripto em tempo real e flash verde/vermelho por célula. Construído como um **BFF com camada de cache e provedores em cascata** (brapi.dev → Yahoo Finance): resiliente a queda de provedor, *rate limit* e até aos 404 espúrios do free tier — o erro só chega ao cliente quando as duas fontes desconhecem o ativo.
+
+```mermaid
+flowchart LR
+    B[Browser] -->|SSR / ISR 60s| F[FrontEnd<br/>Next.js 16 + Tailwind]
+    B -->|ticks 10s<br/>+ pulso 24h| A
+    F -->|"REST /v1 (JSON)"| A[BackEnd<br/>Fastify 5 + TypeScript]
+    A -->|cache-aside<br/>TTL 10s–5min| C[(Cache<br/>Redis ou Memory)]
+    A -->|timeout 8s + retry<br/>+ stale fallback| P[brapi.dev · B3]
+    A -.->|fallback + sparklines<br/>+ câmbio/cripto| Y[Yahoo Finance]
+```
+
+- **Clean Architecture pragmática por feature** — domínio e casos de uso dependem apenas das portas `MarketDataPort`, `SparklinePort`, `LiveTickPort` e `CachePort`; nenhum conhece Fastify nem os provedores.
+- **Provedores em cascata via decorator**: brapi.dev como fonte primária e Yahoo Finance como reserva — 404 só chega ao cliente quando os dois desconhecem o ativo.
+- **API REST `/v1` versionada com OpenAPI/Swagger**, validação de entrada e saída com **Zod** e erros no padrão **RFC 7807** (Problem Details) — *stack trace* nunca vaza em produção.
+- **Painel vivo 24h**: canal de ticks intradiários (10s), fita com pulso de mercados (**USD/BRL, EUR/BRL, BTC/USD, IBOV**) e reconciliação seletiva por linha com `React.memo` — só a célula que mudou repinta.
+- **Produção hardening**: `helmet`, CORS restrito por env, rate limit 60 req/min por IP, logs estruturados em JSON (**Pino**), *health/ready checks* e **Docker**.
+
+`Next.js 16` `Fastify 5` `TypeScript` `TanStack Query` `Recharts` `Redis` `Zod` `Pino` `Docker` `Vercel`
+
+<div align="center">
+
+<a href="https://leypow.vercel.app">
+  <img src="https://img.shields.io/badge/Ver_no_ar-0a0a0a?style=flat-square&logo=vercel&logoColor=C9A84C"/>
+</a>
+&nbsp;
+<a href="https://leypow-api.vercel.app/docs">
+  <img src="https://img.shields.io/badge/API_%C2%B7_Swagger-0a0a0a?style=flat-square&logo=swagger&logoColor=C9A84C"/>
+</a>
+&nbsp;
+<a href="https://github.com/DevRafaelprogrammer/Leypow">
+  <img src="https://img.shields.io/badge/C%C3%B3digo-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
 ### ⭐ Casttle &nbsp;·&nbsp; *Plataforma full-stack de cotações de criptomoedas em tempo real*
 
 </div>
