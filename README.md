@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:0a0a0a,70:111111,100:C9A84C&height=230&section=header&text=Rafael%20Lopes%20de%20Souza&fontSize=40&fontColor=C9A84C&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%94%20Node.js%20%C2%B7%20TypeScript%20%C2%B7%20Next.js%20%C2%B7%20PostgreSQL&descAlignY=60&descSize=15&descColor=8a8a8a" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Rafael Lopes de Souza — Full-Stack Engineer · Node.js · TypeScript · Next.js · PostgreSQL"/>
 
 </div>
 

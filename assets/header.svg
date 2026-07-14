@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" role="img" aria-label="Rafael Lopes de Souza — Full-Stack Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcfcfc"/>
+      <stop offset="100%" stop-color="#ebebeb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fundo -->
+  <rect width="1600" height="420" fill="url(#bg)"/>
+
+  <!-- camada de código (wallpaper discreto) -->
+  <g font-family="Consolas, 'Courier New', monospace" fill="#000000">
+    <text x="48"  y="46"  font-size="19" opacity="0.07">const engineer = { name: "Rafael Lopes de Souza", stack: ["TypeScript", "Node.js"] };</text>
+    <text x="1240" y="46" font-size="17" opacity="0.055">git push origin main</text>
+    <text x="80"  y="84"  font-size="18" opacity="0.06">app.get('/v1/stocks', async (request) =&gt; useCases.listStocks(request.query));</text>
+    <text x="1030" y="84" font-size="17" opacity="0.05">npm run build &amp;&amp; npm test</text>
+    <text x="56"  y="122" font-size="18" opacity="0.055">export class FallbackProvider implements MarketDataPort, LiveTickPort { /* cascata */ }</text>
+    <text x="1180" y="122" font-size="17" opacity="0.06">docker compose up -d</text>
+    <text x="120" y="158" font-size="17" opacity="0.045">return cacheAside(cache, key, TTL.list, () =&gt; provider.listStocks(params));</text>
+    <text x="1100" y="158" font-size="16" opacity="0.04">SELECT * FROM quotes;</text>
+
+    <text x="90"  y="300" font-size="17" opacity="0.045">const cache = env.REDIS_URL ? new RedisCache(env.REDIS_URL) : new MemoryCache();</text>
+    <text x="1150" y="300" font-size="16" opacity="0.05">tsc -p tsconfig.build.json</text>
+    <text x="60"  y="336" font-size="18" opacity="0.06">await app.register(marketRoutes(useCases), { prefix: '/v1' }); // OpenAPI · Zod · RFC 7807</text>
+    <text x="1080" y="336" font-size="17" opacity="0.055">JWT RS256 · RBAC · RLS</text>
+    <text x="100" y="372" font-size="18" opacity="0.055">SELECT ticker, price, market_cap FROM stocks ORDER BY market_cap DESC LIMIT 100;</text>
+    <text x="1120" y="372" font-size="17" opacity="0.05">vercel --prod --yes</text>
+    <text x="48"  y="406" font-size="17" opacity="0.045">principle: () =&gt; "Código limpo não é opção — é profissionalismo."</text>
+    <text x="1040" y="406" font-size="16" opacity="0.045">git commit -m "clean architecture"</text>
+  </g>
+
+  <!-- símbolos decorativos -->
+  <g font-family="Consolas, 'Courier New', monospace" fill="#000000">
+    <text x="70"   y="265" font-size="190" opacity="0.045">{&#8201;}</text>
+    <text x="1300" y="265" font-size="170" opacity="0.045">&lt;/&gt;</text>
+  </g>
+
+  <!-- título -->
+  <text x="800" y="200" text-anchor="middle"
+        font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="68" font-weight="700" letter-spacing="1"
+        fill="#0a0a0a">Rafael Lopes de Souza</text>
+
+  <!-- subtítulo -->
+  <text x="800" y="252" text-anchor="middle"
+        font-family="Consolas, 'Courier New', monospace"
+        font-size="23" letter-spacing="2"
+        fill="#3d3d3d">Full-Stack Engineer — Node.js · TypeScript · Next.js · PostgreSQL</text>
+
+  <!-- filete dourado da marca -->
+  <rect x="0" y="416" width="1600" height="4" fill="#C9A84C"/>
+</svg>
