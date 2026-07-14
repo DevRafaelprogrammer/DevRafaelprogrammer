@@ -138,14 +138,6 @@ flowchart LR
 <a href="https://leypow.vercel.app">
   <img src="https://img.shields.io/badge/Ver_no_ar-0a0a0a?style=flat-square&logo=vercel&logoColor=C9A84C"/>
 </a>
-&nbsp;
-<a href="https://leypow-api.vercel.app/docs">
-  <img src="https://img.shields.io/badge/API_%C2%B7_Swagger-0a0a0a?style=flat-square&logo=swagger&logoColor=C9A84C"/>
-</a>
-&nbsp;
-<a href="https://github.com/DevRafaelprogrammer/Leypow">
-  <img src="https://img.shields.io/badge/C%C3%B3digo-0a0a0a?style=flat-square&logo=github&logoColor=C9A84C"/>
-</a>
 
 </div>
 
