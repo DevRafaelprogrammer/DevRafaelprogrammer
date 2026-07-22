@@ -191,6 +191,41 @@ flowchart LR
 
 <br/>
 
+<div align="center">
+
+### ⭐ Next Level &nbsp;·&nbsp; *Planejador semanal de execução com dashboard editorial e segurança no banco*
+
+</div>
+
+Planejador semanal (Seg–Sex) para squads de produto, com estética de **editorial de moda em preto & branco** e engenharia de segurança levada a sério. Um **client estático sem framework** conversa direto com o **Supabase**: autenticação real com rota protegida e cada atividade vivendo em Postgres sob **Row Level Security por usuário**. Sem nuvem disponível, o app **degrada para `localStorage`** e faz **migração local→nuvem** automática quando a conexão volta — o produto nunca trava.
+
+```mermaid
+flowchart LR
+    B[Browser] --> F[FrontEnd editorial<br/>HTML + CSS + JS<br/>Vercel + CSP estrito]
+    F -->|"login / sessão JWT"| A[Supabase Auth<br/>GoTrue]
+    F -->|"REST · PostgREST"| D[(Postgres<br/>RLS por usuário)]
+    F -.->|"offline · fallback + migração"| L[(localStorage)]
+    F -->|"export em 1 clique"| P[Export PDF<br/>jsPDF]
+```
+
+- **Segurança no banco, não só no app** — cada usuário só enxerga/edita as próprias atividades via **Row Level Security**; políticas escopadas ao papel `authenticated`, `(select auth.uid())` avaliado em _initplan_ e **privilégio mínimo** (`anon` sem acesso à tabela).
+- **Armazenamento resiliente** — uma única camada com a mesma interface para **nuvem (Supabase)** e **local (`localStorage`)**: funciona offline, migra sozinho e usa **ações otimistas com reversão** em erro.
+- **Postgres endurecido** — trigger de `updated_at` com `search_path` fixo (fecha o alerta _Function Search Path Mutable_), `created_at` imutável e constraints nomeadas; schema idempotente e _upgrade-safe_.
+- **Segurança na borda** — **CSP estrito** (`script-src 'self'`), HSTS, `X-Frame-Options`, `Referrer-Policy` e `Permissions-Policy`; **zero dependência via CDN** (bibliotecas self-hosted).
+- **Experiência editorial** — preto & branco com **Bodoni Moda + Jost**, drag-and-drop entre os dias, **exclusão com "Desfazer" animado** (sem pop-up nativo) e **exportação em PDF** com um clique. Acessível e sensível a `prefers-reduced-motion`.
+
+`Supabase` `PostgreSQL · RLS` `Auth · JWT` `JavaScript` `HTML5` `CSS3` `jsPDF` `Vercel` `CSP`
+
+<div align="center">
+
+<a href="https://nextlevel-eight-rho.vercel.app">
+  <img src="https://img.shields.io/badge/Ver_no_ar-0a0a0a?style=flat-square&logo=vercel&logoColor=C9A84C"/>
+</a>
+
+</div>
+
+<br/>
+
 <table>
 <tr>
 <td width="50%" valign="top">
