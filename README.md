@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Rafael Lopes de Souza — Full-Stack Engineer · Node.js · TypeScript · Next.js · PostgreSQL"/>
+<img src="assets/header.svg" width="100%" alt="Rafael Lopes de Souza — Developer · Node.js · TypeScript · Next.js · PostgreSQL"/>
 
 </div>
 
@@ -302,7 +302,7 @@ Portfólio pessoal com estética editorial dark publicado na Vercel, além de re
 
 ## Experiência
 
-### Desenvolvedor Backend — Projetos Freelance *(2023 — Presente)*
+### Developer — Projetos Freelance *(2023 — Presente)*
 
 - Desenvolvimento de **APIs RESTful** e sistemas back-end com Node.js, TypeScript e Java, integrando camada de dados e interfaces Next.js/React em ambiente de produção
 - Modelagem de **bancos de dados relacionais** em PostgreSQL — schemas, índices, RLS e políticas de acesso multi-tenant
